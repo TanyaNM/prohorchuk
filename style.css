@@ -1,0 +1,46 @@
+body{
+  font-family: sans-serif;
+  background-color: red;
+  margin: 0;
+  
+}
+
+/*Зроби цей сайт красивим 😉*/
+
+nav{
+    display: flex;
+    justify-content: center;
+    
+}
+nav a{
+    padding: 20px;
+    text-decoration: none;
+    color:#e30d09;
+    
+}
+header{
+    background-color: darkred;
+    padding: 20px;;
+}
+h1{
+    text-align: center;
+}
+img{
+    width:400px;
+    height:300px;
+    margin: 20px;
+}
+div{
+    display:flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+p{
+    padding-left:50px;
+}
+h2{
+       padding-left:50px; 
+}
+.q{
+    text-align: center;
+}
